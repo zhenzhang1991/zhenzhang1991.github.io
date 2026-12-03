@@ -96,6 +96,12 @@ Publications for more details:
 * * *
 
 # Peer-reviewed publications
+0. Connecting heterogeneous dynamics with local entropy <br>
+   Jun Wu, Walter Kob, Yujie Wang, and *Zhen Zhang* <br>
+   [J. Chem. Phys. **165**, 194501 (2026)](https://doi.org/10.1063/5.0358301)
+0. Effective particle size as a control parameter for rough hard-particle fluids <br>
+   Nanqing Xiao, *Zhen Zhang*, Walter Kob, and Yujie Wang <br>
+   [Phys. Rev. Research **8**, 043041 (2026)](https://doi.org/10.1103/nqb9-w9r3)
 0. Symmetry transitions beyond the nanoscale in pressurized silica glass <br>
    *Zhen Zhang*, Zhencheng Xie, and Walter Kob <br>
    [Proc. Natl. Acad. Sci. U.S.A. **122**, e2524058122 (2025)](docs/2025-zhang-pnas.pdf) [[PNAS Commentary](https://www.pnas.org/doi/10.1073/pnas.2530034122)]
@@ -172,6 +178,13 @@ Publications for more details:
    *Zhen Zhang*, Bing Xie, Wang Zhou, Jiang Diao, and Hongyi Li <br>
    [ISIJ Int. **56**, 828 (2016)](docs/2016-zhang-isij.pdf)
 {: reversed="reversed"}
+
+## Preprints
+
+* Emergent medium-range order in amorphous silicon <br>
+  *Zhen Zhang*, Stephen R. Elliott, Yujie Wang, and Walter Kob <br>
+  [arXiv:2610.19620 (2026)](https://arxiv.org/abs/2610.19620)
+
 * * *
 
 # Group Members
